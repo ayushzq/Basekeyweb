@@ -1,3 +1,9 @@
+// File ke upar baaki imports ke saath:
+import { PingController } from './modules/ping/ping.controller';
+
+// @Module({ ... }) ke andar:
+controllers: [PingController],
+
 import { Module, DynamicModule, Type } from '@nestjs/common';
 import { APP_FILTER } from '@nestjs/core';
 import { ServeStaticModule, ServeStaticModuleOptions } from '@nestjs/serve-static';
